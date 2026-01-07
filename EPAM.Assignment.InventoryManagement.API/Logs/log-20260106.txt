@@ -1,0 +1,289 @@
+2026-01-06 14:43:07.711 +05:30 [INF] Now listening on: https://localhost:7096
+2026-01-06 14:43:07.804 +05:30 [INF] Now listening on: http://localhost:5068
+2026-01-06 14:43:07.889 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-01-06 14:43:07.892 +05:30 [INF] Hosting environment: Development
+2026-01-06 14:43:07.893 +05:30 [INF] Content root path: C:\myDrive\ASP.NET Core WebAPI\EPAM.Assignment.InventoryManagement\EPAM.Assignment.InventoryManagement.API
+2026-01-06 14:43:08.639 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7096/ - null null
+2026-01-06 14:43:08.972 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7096/ - 404 null null 358.1508ms
+2026-01-06 14:43:09.097 +05:30 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7096/, Response status code: 404
+2026-01-06 14:44:13.469 +05:30 [INF] Now listening on: https://localhost:7096
+2026-01-06 14:44:13.545 +05:30 [INF] Now listening on: http://localhost:5068
+2026-01-06 14:44:13.633 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-01-06 14:44:13.634 +05:30 [INF] Hosting environment: Development
+2026-01-06 14:44:13.636 +05:30 [INF] Content root path: C:\myDrive\ASP.NET Core WebAPI\EPAM.Assignment.InventoryManagement\EPAM.Assignment.InventoryManagement.API
+2026-01-06 14:44:14.191 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7096/ - null null
+2026-01-06 14:44:14.458 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7096/ - 404 null null 275.7871ms
+2026-01-06 14:44:14.478 +05:30 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7096/, Response status code: 404
+2026-01-06 14:44:34.374 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5068/swagger - null null
+2026-01-06 14:44:34.395 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5068/swagger - 301 null null 21.4527ms
+2026-01-06 14:44:34.405 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5068/swagger/index.html - null null
+2026-01-06 14:44:34.522 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5068/swagger/index.html - 200 null text/html;charset=utf-8 117.0718ms
+2026-01-06 14:44:34.536 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5068/swagger/swagger-ui.css - null null
+2026-01-06 14:44:34.550 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5068/swagger/index.css - null null
+2026-01-06 14:44:34.551 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5068/swagger/swagger-ui-bundle.js - null null
+2026-01-06 14:44:34.571 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5068/swagger/index.css - 200 152 text/css 21.0629ms
+2026-01-06 14:44:34.571 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5068/swagger/swagger-ui.css - 200 26248 text/css 35.307ms
+2026-01-06 14:44:34.583 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5068/swagger/swagger-ui-standalone-preset.js - null null
+2026-01-06 14:44:34.588 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5068/swagger/index.js - null null
+2026-01-06 14:44:34.589 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5068/swagger/swagger-ui-bundle.js - 200 424871 text/javascript 38.0396ms
+2026-01-06 14:44:34.601 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5068/swagger/swagger-ui-standalone-preset.js - 200 77848 text/javascript 17.2153ms
+2026-01-06 14:44:34.603 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5068/swagger/index.js - 200 null application/javascript;charset=utf-8 14.9648ms
+2026-01-06 14:44:34.616 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5068/_vs/browserLink - null null
+2026-01-06 14:44:34.622 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5068/_framework/aspnetcore-browser-refresh.js - null null
+2026-01-06 14:44:34.654 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5068/_framework/aspnetcore-browser-refresh.js - 200 16563 application/javascript; charset=utf-8 32.384ms
+2026-01-06 14:44:34.692 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5068/_vs/browserLink - 200 null text/javascript; charset=UTF-8 76.0086ms
+2026-01-06 14:44:34.943 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5068/swagger/v1/swagger.json - null null
+2026-01-06 14:44:34.967 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5068/swagger/favicon-32x32.png - null null
+2026-01-06 14:44:34.968 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5068/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 25.3232ms
+2026-01-06 14:44:34.973 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5068/swagger/favicon-32x32.png - 200 628 image/png 6.5277ms
+2026-01-06 15:09:54.080 +05:30 [INF] Now listening on: https://localhost:7096
+2026-01-06 15:09:54.159 +05:30 [INF] Now listening on: http://localhost:5068
+2026-01-06 15:09:54.241 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-01-06 15:09:54.242 +05:30 [INF] Hosting environment: Development
+2026-01-06 15:09:54.243 +05:30 [INF] Content root path: C:\myDrive\ASP.NET Core WebAPI\EPAM.Assignment.InventoryManagement\EPAM.Assignment.InventoryManagement.API
+2026-01-06 15:09:54.678 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7096/ - null null
+2026-01-06 15:09:54.875 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7096/ - 404 null null 212.5314ms
+2026-01-06 15:09:54.894 +05:30 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7096/, Response status code: 404
+2026-01-06 15:09:59.798 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7096/_vs/browserLink - null null
+2026-01-06 15:09:59.798 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7096/_framework/aspnetcore-browser-refresh.js - null null
+2026-01-06 15:09:59.838 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7096/_framework/aspnetcore-browser-refresh.js - 200 16563 application/javascript; charset=utf-8 40.4411ms
+2026-01-06 15:09:59.852 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7096/_vs/browserLink - 200 null text/javascript; charset=UTF-8 53.579ms
+2026-01-06 15:09:59.885 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7096/swagger/v1/swagger.json - null null
+2026-01-06 15:09:59.910 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7096/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 24.8326ms
+2026-01-06 15:10:03.838 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7096/api/Product - null null
+2026-01-06 15:10:03.848 +05:30 [INF] Executing endpoint 'EPAM.Assignment.InventoryManagement.API.Controllers.ProductController.GetAll (EPAM.Assignment.InventoryManagement.API)'
+2026-01-06 15:10:03.868 +05:30 [INF] Executed endpoint 'EPAM.Assignment.InventoryManagement.API.Controllers.ProductController.GetAll (EPAM.Assignment.InventoryManagement.API)'
+2026-01-06 15:10:03.873 +05:30 [ERR] An unhandled exception has occurred while executing the request.
+System.InvalidOperationException: Multiple constructors accepting all given argument types have been found in type 'EPAM.Assignment.InventoryManagement.API.Controllers.ProductController'. There should only be one applicable constructor.
+   at Microsoft.Extensions.DependencyInjection.ActivatorUtilities.TryFindMatchingConstructor(Type instanceType, Type[] argumentTypes, ConstructorInfo& matchingConstructor, Nullable`1[]& parameterMap)
+   at Microsoft.Extensions.DependencyInjection.ActivatorUtilities.FindApplicableConstructor(Type instanceType, Type[] argumentTypes, ConstructorInfoEx[] constructors, ConstructorInfo& matchingConstructor, Nullable`1[]& matchingParameterMap)
+   at Microsoft.Extensions.DependencyInjection.ActivatorUtilities.CreateFactoryInternal(Type instanceType, Type[] argumentTypes, ParameterExpression& provider, ParameterExpression& argumentArray, Expression& factoryExpressionBody)
+   at Microsoft.Extensions.DependencyInjection.ActivatorUtilities.CreateFactory(Type instanceType, Type[] argumentTypes)
+   at Microsoft.AspNetCore.Mvc.Controllers.ControllerActivatorProvider.CreateActivator(ControllerActionDescriptor descriptor)
+   at Microsoft.AspNetCore.Mvc.Controllers.ControllerFactoryProvider.CreateControllerFactory(ControllerActionDescriptor descriptor)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvokerCache.GetCachedResult(ControllerContext controllerContext)
+   at Microsoft.AspNetCore.Mvc.Routing.ControllerRequestDelegateFactory.<>c__DisplayClass12_0.<CreateRequestDelegate>b__0(HttpContext context)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.Invoke(HttpContext httpContext)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2026-01-06 15:10:04.003 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7096/api/Product - 500 null text/plain; charset=utf-8 164.9065ms
+2026-01-06 15:11:40.981 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7096/swagger/index.html - null null
+2026-01-06 15:11:41.003 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5068/swagger/index.html - null null
+2026-01-06 15:11:41.094 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7096/swagger/index.html - 200 null text/html;charset=utf-8 112.1227ms
+2026-01-06 15:11:41.094 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5068/swagger/index.html - 200 null text/html;charset=utf-8 91.2582ms
+2026-01-06 15:11:41.137 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7096/_vs/browserLink - null null
+2026-01-06 15:11:41.141 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7096/_framework/aspnetcore-browser-refresh.js - null null
+2026-01-06 15:11:41.178 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5068/_vs/browserLink - null null
+2026-01-06 15:11:41.185 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7096/_framework/aspnetcore-browser-refresh.js - 200 16563 application/javascript; charset=utf-8 43.7129ms
+2026-01-06 15:11:41.178 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5068/_framework/aspnetcore-browser-refresh.js - null null
+2026-01-06 15:11:41.202 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5068/_vs/browserLink - 200 null text/javascript; charset=UTF-8 23.8371ms
+2026-01-06 15:11:41.202 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5068/_framework/aspnetcore-browser-refresh.js - 200 16563 application/javascript; charset=utf-8 24.0244ms
+2026-01-06 15:11:41.203 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7096/_vs/browserLink - 200 null text/javascript; charset=UTF-8 66.8411ms
+2026-01-06 15:11:41.279 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7096/swagger/v1/swagger.json - null null
+2026-01-06 15:11:41.290 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7096/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 10.086ms
+2026-01-06 15:11:41.389 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5068/swagger/v1/swagger.json - null null
+2026-01-06 15:11:41.403 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5068/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 13.1978ms
+2026-01-06 15:11:53.695 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7096/api/Product - null null
+2026-01-06 15:11:53.702 +05:30 [INF] Executing endpoint 'EPAM.Assignment.InventoryManagement.API.Controllers.ProductController.GetAll (EPAM.Assignment.InventoryManagement.API)'
+2026-01-06 15:11:53.723 +05:30 [INF] Route matched with {action = "GetAll", controller = "Product"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.IEnumerable`1[EPAM.Assignment.InventoryManagement.Application.DTO.ProductDto]]] GetAll() on controller EPAM.Assignment.InventoryManagement.API.Controllers.ProductController (EPAM.Assignment.InventoryManagement.API).
+2026-01-06 15:11:53.746 +05:30 [INF] Fetching all products.
+2026-01-06 15:11:54.387 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.Linq.Enumerable+ListSelectIterator`2[[EPAM.Assignment.InventoryManagement.Domain.Entity.Product, EPAM.Assignment.InventoryManagement.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[EPAM.Assignment.InventoryManagement.Application.DTO.ProductDto, EPAM.Assignment.InventoryManagement.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-01-06 15:11:54.431 +05:30 [INF] Executed action EPAM.Assignment.InventoryManagement.API.Controllers.ProductController.GetAll (EPAM.Assignment.InventoryManagement.API) in 697.9382ms
+2026-01-06 15:11:54.435 +05:30 [INF] Executed endpoint 'EPAM.Assignment.InventoryManagement.API.Controllers.ProductController.GetAll (EPAM.Assignment.InventoryManagement.API)'
+2026-01-06 15:11:54.442 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7096/api/Product - 200 null application/json; charset=utf-8 746.5938ms
+2026-01-06 15:47:55.094 +05:30 [INF] Now listening on: https://localhost:7096
+2026-01-06 15:47:55.136 +05:30 [INF] Now listening on: http://localhost:5068
+2026-01-06 15:47:55.201 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-01-06 15:47:55.204 +05:30 [INF] Hosting environment: Development
+2026-01-06 15:47:55.207 +05:30 [INF] Content root path: C:\myDrive\ASP.NET Core WebAPI\EPAM.Assignment.InventoryManagement\EPAM.Assignment.InventoryManagement.API
+2026-01-06 15:47:56.285 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7096/ - null null
+2026-01-06 15:47:56.501 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7096/ - 404 null null 227.0342ms
+2026-01-06 15:47:56.577 +05:30 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7096/, Response status code: 404
+2026-01-06 15:48:05.377 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7096/_framework/aspnetcore-browser-refresh.js - null null
+2026-01-06 15:48:05.378 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7096/_vs/browserLink - null null
+2026-01-06 15:48:05.411 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7096/_framework/aspnetcore-browser-refresh.js - 200 16563 application/javascript; charset=utf-8 34.2356ms
+2026-01-06 15:48:05.438 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7096/_vs/browserLink - 200 null text/javascript; charset=UTF-8 59.8712ms
+2026-01-06 15:48:05.471 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7096/swagger/v1/swagger.json - null null
+2026-01-06 15:48:05.492 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7096/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 21.4926ms
+2026-01-06 15:48:10.336 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7096/api/Product - null null
+2026-01-06 15:48:10.348 +05:30 [INF] Executing endpoint 'EPAM.Assignment.InventoryManagement.API.Controllers.ProductController.GetAll (EPAM.Assignment.InventoryManagement.API)'
+2026-01-06 15:48:10.384 +05:30 [INF] Route matched with {action = "GetAll", controller = "Product"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.IEnumerable`1[EPAM.Assignment.InventoryManagement.Application.DTO.ProductDto]]] GetAll() on controller EPAM.Assignment.InventoryManagement.API.Controllers.ProductController (EPAM.Assignment.InventoryManagement.API).
+2026-01-06 15:48:10.403 +05:30 [INF] Fetching all products.
+2026-01-06 15:48:11.171 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.Linq.Enumerable+ListSelectIterator`2[[EPAM.Assignment.InventoryManagement.Domain.Entity.Product, EPAM.Assignment.InventoryManagement.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[EPAM.Assignment.InventoryManagement.Application.DTO.ProductDto, EPAM.Assignment.InventoryManagement.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-01-06 15:48:11.199 +05:30 [INF] Executed action EPAM.Assignment.InventoryManagement.API.Controllers.ProductController.GetAll (EPAM.Assignment.InventoryManagement.API) in 808.7685ms
+2026-01-06 15:48:11.202 +05:30 [INF] Executed endpoint 'EPAM.Assignment.InventoryManagement.API.Controllers.ProductController.GetAll (EPAM.Assignment.InventoryManagement.API)'
+2026-01-06 15:48:11.205 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7096/api/Product - 200 null application/json; charset=utf-8 868.1981ms
+2026-01-06 15:48:17.274 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7096/api/Product - null null
+2026-01-06 15:48:17.278 +05:30 [INF] Executing endpoint 'EPAM.Assignment.InventoryManagement.API.Controllers.ProductController.GetAll (EPAM.Assignment.InventoryManagement.API)'
+2026-01-06 15:48:17.282 +05:30 [INF] Route matched with {action = "GetAll", controller = "Product"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.IEnumerable`1[EPAM.Assignment.InventoryManagement.Application.DTO.ProductDto]]] GetAll() on controller EPAM.Assignment.InventoryManagement.API.Controllers.ProductController (EPAM.Assignment.InventoryManagement.API).
+2026-01-06 15:48:17.284 +05:30 [INF] Fetching all products.
+2026-01-06 15:48:17.290 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.Linq.Enumerable+ListSelectIterator`2[[EPAM.Assignment.InventoryManagement.Domain.Entity.Product, EPAM.Assignment.InventoryManagement.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[EPAM.Assignment.InventoryManagement.Application.DTO.ProductDto, EPAM.Assignment.InventoryManagement.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-01-06 15:48:17.293 +05:30 [INF] Executed action EPAM.Assignment.InventoryManagement.API.Controllers.ProductController.GetAll (EPAM.Assignment.InventoryManagement.API) in 9.4674ms
+2026-01-06 15:48:17.294 +05:30 [INF] Executed endpoint 'EPAM.Assignment.InventoryManagement.API.Controllers.ProductController.GetAll (EPAM.Assignment.InventoryManagement.API)'
+2026-01-06 15:48:17.295 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7096/api/Product - 200 null application/json; charset=utf-8 21.3622ms
+2026-01-06 15:49:22.960 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5068/api/Product - null null
+2026-01-06 15:49:22.976 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5068/api/Product - 307 0 null 16.1264ms
+2026-01-06 15:49:23.072 +05:30 [INF] Request starting HTTP/1.1 GET https://localhost:7096/api/Product - null null
+2026-01-06 15:49:23.076 +05:30 [INF] Executing endpoint 'EPAM.Assignment.InventoryManagement.API.Controllers.ProductController.GetAll (EPAM.Assignment.InventoryManagement.API)'
+2026-01-06 15:49:23.077 +05:30 [INF] Route matched with {action = "GetAll", controller = "Product"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.IEnumerable`1[EPAM.Assignment.InventoryManagement.Application.DTO.ProductDto]]] GetAll() on controller EPAM.Assignment.InventoryManagement.API.Controllers.ProductController (EPAM.Assignment.InventoryManagement.API).
+2026-01-06 15:49:23.080 +05:30 [INF] Fetching all products.
+2026-01-06 15:49:23.136 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.Linq.Enumerable+ListSelectIterator`2[[EPAM.Assignment.InventoryManagement.Domain.Entity.Product, EPAM.Assignment.InventoryManagement.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[EPAM.Assignment.InventoryManagement.Application.DTO.ProductDto, EPAM.Assignment.InventoryManagement.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-01-06 15:49:23.146 +05:30 [INF] Executed action EPAM.Assignment.InventoryManagement.API.Controllers.ProductController.GetAll (EPAM.Assignment.InventoryManagement.API) in 67.1258ms
+2026-01-06 15:49:23.147 +05:30 [INF] Executed endpoint 'EPAM.Assignment.InventoryManagement.API.Controllers.ProductController.GetAll (EPAM.Assignment.InventoryManagement.API)'
+2026-01-06 15:49:23.149 +05:30 [INF] Request finished HTTP/1.1 GET https://localhost:7096/api/Product - 200 null application/json; charset=utf-8 77.0587ms
+2026-01-06 16:16:47.010 +05:30 [INF] Now listening on: https://localhost:7096
+2026-01-06 16:16:47.061 +05:30 [INF] Now listening on: http://localhost:5068
+2026-01-06 16:16:47.130 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-01-06 16:16:47.132 +05:30 [INF] Hosting environment: Development
+2026-01-06 16:16:47.134 +05:30 [INF] Content root path: C:\myDrive\ASP.NET Core WebAPI\EPAM.Assignment.InventoryManagement\EPAM.Assignment.InventoryManagement.API
+2026-01-06 16:16:48.355 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7096/ - null null
+2026-01-06 16:16:48.760 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7096/ - 404 null null 436.8889ms
+2026-01-06 16:16:48.821 +05:30 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7096/, Response status code: 404
+2026-01-06 16:16:52.905 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7096/_framework/aspnetcore-browser-refresh.js - null null
+2026-01-06 16:16:52.905 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7096/_vs/browserLink - null null
+2026-01-06 16:16:52.972 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7096/_framework/aspnetcore-browser-refresh.js - 200 16563 application/javascript; charset=utf-8 67.1147ms
+2026-01-06 16:16:53.063 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7096/_vs/browserLink - 200 null text/javascript; charset=UTF-8 157.693ms
+2026-01-06 16:16:53.111 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7096/swagger/v1/swagger.json - null null
+2026-01-06 16:16:53.172 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7096/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 60.7423ms
+2026-01-06 16:16:58.399 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7096/api/Product - null null
+2026-01-06 16:16:58.418 +05:30 [INF] Executing endpoint 'EPAM.Assignment.InventoryManagement.API.Controllers.ProductController.GetAll (EPAM.Assignment.InventoryManagement.API)'
+2026-01-06 16:16:58.483 +05:30 [INF] Route matched with {action = "GetAll", controller = "Product"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.IEnumerable`1[EPAM.Assignment.InventoryManagement.Application.DTO.ProductDto]]] GetAll() on controller EPAM.Assignment.InventoryManagement.API.Controllers.ProductController (EPAM.Assignment.InventoryManagement.API).
+2026-01-06 16:16:58.516 +05:30 [INF] Fetching all products.
+2026-01-06 16:16:59.710 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.Linq.Enumerable+ListSelectIterator`2[[EPAM.Assignment.InventoryManagement.Domain.Entity.Product, EPAM.Assignment.InventoryManagement.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[EPAM.Assignment.InventoryManagement.Application.DTO.ProductDto, EPAM.Assignment.InventoryManagement.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-01-06 16:16:59.784 +05:30 [INF] Executed action EPAM.Assignment.InventoryManagement.API.Controllers.ProductController.GetAll (EPAM.Assignment.InventoryManagement.API) in 1281.7818ms
+2026-01-06 16:16:59.791 +05:30 [INF] Executed endpoint 'EPAM.Assignment.InventoryManagement.API.Controllers.ProductController.GetAll (EPAM.Assignment.InventoryManagement.API)'
+2026-01-06 16:16:59.798 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7096/api/Product - 200 null application/json; charset=utf-8 1399.6944ms
+2026-01-06 16:18:15.586 +05:30 [INF] Now listening on: http://localhost:5068
+2026-01-06 16:18:15.881 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-01-06 16:18:15.902 +05:30 [INF] Hosting environment: Development
+2026-01-06 16:18:15.920 +05:30 [INF] Content root path: C:\myDrive\ASP.NET Core WebAPI\EPAM.Assignment.InventoryManagement\EPAM.Assignment.InventoryManagement.API
+2026-01-06 16:18:15.974 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5068/ - null null
+2026-01-06 16:18:16.512 +05:30 [WRN] Failed to determine the https port for redirect.
+2026-01-06 16:18:16.550 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5068/ - 404 null null 601.1992ms
+2026-01-06 16:18:16.569 +05:30 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5068/, Response status code: 404
+2026-01-06 16:18:19.979 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5068/_vs/browserLink - null null
+2026-01-06 16:18:19.979 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5068/_framework/aspnetcore-browser-refresh.js - null null
+2026-01-06 16:18:20.038 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5068/_framework/aspnetcore-browser-refresh.js - 200 16563 application/javascript; charset=utf-8 61.2608ms
+2026-01-06 16:18:20.061 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5068/_vs/browserLink - 200 null text/javascript; charset=UTF-8 83.1693ms
+2026-01-06 16:18:20.096 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5068/swagger/v1/swagger.json - null null
+2026-01-06 16:18:20.133 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5068/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 36.4809ms
+2026-01-06 16:18:27.950 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5068/api/Product - null null
+2026-01-06 16:18:27.967 +05:30 [INF] Executing endpoint 'EPAM.Assignment.InventoryManagement.API.Controllers.ProductController.GetAll (EPAM.Assignment.InventoryManagement.API)'
+2026-01-06 16:18:28.032 +05:30 [INF] Route matched with {action = "GetAll", controller = "Product"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.IEnumerable`1[EPAM.Assignment.InventoryManagement.Application.DTO.ProductDto]]] GetAll() on controller EPAM.Assignment.InventoryManagement.API.Controllers.ProductController (EPAM.Assignment.InventoryManagement.API).
+2026-01-06 16:18:28.069 +05:30 [INF] Fetching all products.
+2026-01-06 16:18:29.273 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.Linq.Enumerable+ListSelectIterator`2[[EPAM.Assignment.InventoryManagement.Domain.Entity.Product, EPAM.Assignment.InventoryManagement.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[EPAM.Assignment.InventoryManagement.Application.DTO.ProductDto, EPAM.Assignment.InventoryManagement.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-01-06 16:18:29.339 +05:30 [INF] Executed action EPAM.Assignment.InventoryManagement.API.Controllers.ProductController.GetAll (EPAM.Assignment.InventoryManagement.API) in 1285.2784ms
+2026-01-06 16:18:29.344 +05:30 [INF] Executed endpoint 'EPAM.Assignment.InventoryManagement.API.Controllers.ProductController.GetAll (EPAM.Assignment.InventoryManagement.API)'
+2026-01-06 16:18:29.354 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5068/api/Product - 200 null application/json; charset=utf-8 1403.7416ms
+2026-01-06 16:19:34.355 +05:30 [INF] Now listening on: http://localhost:5068
+2026-01-06 16:19:34.434 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-01-06 16:19:34.437 +05:30 [INF] Hosting environment: Development
+2026-01-06 16:19:34.440 +05:30 [INF] Content root path: C:\myDrive\ASP.NET Core WebAPI\EPAM.Assignment.InventoryManagement\EPAM.Assignment.Inventorymanagement.API
+2026-01-06 16:19:46.168 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5068/swagger/index.html - null null
+2026-01-06 16:19:46.472 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5068/swagger/index.html - 200 null text/html;charset=utf-8 308.5757ms
+2026-01-06 16:19:46.581 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5068/swagger/v1/swagger.json - null null
+2026-01-06 16:19:46.910 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5068/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 326.7532ms
+2026-01-06 16:19:52.145 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5068/api/Product - null null
+2026-01-06 16:19:52.173 +05:30 [WRN] Failed to determine the https port for redirect.
+2026-01-06 16:19:52.188 +05:30 [INF] Executing endpoint 'EPAM.Assignment.InventoryManagement.API.Controllers.ProductController.GetAll (EPAM.Assignment.InventoryManagement.API)'
+2026-01-06 16:19:52.247 +05:30 [INF] Route matched with {action = "GetAll", controller = "Product"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.IEnumerable`1[EPAM.Assignment.InventoryManagement.Application.DTO.ProductDto]]] GetAll() on controller EPAM.Assignment.InventoryManagement.API.Controllers.ProductController (EPAM.Assignment.InventoryManagement.API).
+2026-01-06 16:19:52.267 +05:30 [INF] Fetching all products.
+2026-01-06 16:19:53.289 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.Linq.Enumerable+ListSelectIterator`2[[EPAM.Assignment.InventoryManagement.Domain.Entity.Product, EPAM.Assignment.InventoryManagement.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[EPAM.Assignment.InventoryManagement.Application.DTO.ProductDto, EPAM.Assignment.InventoryManagement.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-01-06 16:19:53.397 +05:30 [INF] Executed action EPAM.Assignment.InventoryManagement.API.Controllers.ProductController.GetAll (EPAM.Assignment.InventoryManagement.API) in 1133.6742ms
+2026-01-06 16:19:53.406 +05:30 [INF] Executed endpoint 'EPAM.Assignment.InventoryManagement.API.Controllers.ProductController.GetAll (EPAM.Assignment.InventoryManagement.API)'
+2026-01-06 16:19:53.414 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5068/api/Product - 200 null application/json; charset=utf-8 1268.4792ms
+2026-01-06 16:20:07.307 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5068/swagger/index.html - null null
+2026-01-06 16:20:07.319 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5068/swagger/index.html - 200 null text/html;charset=utf-8 12.4442ms
+2026-01-06 16:20:07.372 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5068/swagger/v1/swagger.json - null null
+2026-01-06 16:20:07.397 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5068/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 24.7824ms
+2026-01-06 16:20:12.474 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5068/api/Product - null null
+2026-01-06 16:20:12.493 +05:30 [INF] Executing endpoint 'EPAM.Assignment.InventoryManagement.API.Controllers.ProductController.GetAll (EPAM.Assignment.InventoryManagement.API)'
+2026-01-06 16:20:12.499 +05:30 [INF] Route matched with {action = "GetAll", controller = "Product"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.IEnumerable`1[EPAM.Assignment.InventoryManagement.Application.DTO.ProductDto]]] GetAll() on controller EPAM.Assignment.InventoryManagement.API.Controllers.ProductController (EPAM.Assignment.InventoryManagement.API).
+2026-01-06 16:20:12.509 +05:30 [INF] Fetching all products.
+2026-01-06 16:20:12.569 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.Linq.Enumerable+ListSelectIterator`2[[EPAM.Assignment.InventoryManagement.Domain.Entity.Product, EPAM.Assignment.InventoryManagement.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[EPAM.Assignment.InventoryManagement.Application.DTO.ProductDto, EPAM.Assignment.InventoryManagement.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-01-06 16:20:12.578 +05:30 [INF] Executed action EPAM.Assignment.InventoryManagement.API.Controllers.ProductController.GetAll (EPAM.Assignment.InventoryManagement.API) in 70.821ms
+2026-01-06 16:20:12.585 +05:30 [INF] Executed endpoint 'EPAM.Assignment.InventoryManagement.API.Controllers.ProductController.GetAll (EPAM.Assignment.InventoryManagement.API)'
+2026-01-06 16:20:12.591 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5068/api/Product - 200 null application/json; charset=utf-8 116.8474ms
+2026-01-06 16:20:13.892 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5068/api/Product - null null
+2026-01-06 16:20:13.916 +05:30 [INF] Executing endpoint 'EPAM.Assignment.InventoryManagement.API.Controllers.ProductController.GetAll (EPAM.Assignment.InventoryManagement.API)'
+2026-01-06 16:20:13.926 +05:30 [INF] Route matched with {action = "GetAll", controller = "Product"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.IEnumerable`1[EPAM.Assignment.InventoryManagement.Application.DTO.ProductDto]]] GetAll() on controller EPAM.Assignment.InventoryManagement.API.Controllers.ProductController (EPAM.Assignment.InventoryManagement.API).
+2026-01-06 16:20:13.954 +05:30 [INF] Fetching all products.
+2026-01-06 16:20:13.972 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.Linq.Enumerable+ListSelectIterator`2[[EPAM.Assignment.InventoryManagement.Domain.Entity.Product, EPAM.Assignment.InventoryManagement.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[EPAM.Assignment.InventoryManagement.Application.DTO.ProductDto, EPAM.Assignment.InventoryManagement.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-01-06 16:20:13.985 +05:30 [INF] Executed action EPAM.Assignment.InventoryManagement.API.Controllers.ProductController.GetAll (EPAM.Assignment.InventoryManagement.API) in 38.4231ms
+2026-01-06 16:20:13.993 +05:30 [INF] Executed endpoint 'EPAM.Assignment.InventoryManagement.API.Controllers.ProductController.GetAll (EPAM.Assignment.InventoryManagement.API)'
+2026-01-06 16:20:13.997 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5068/api/Product - 200 null application/json; charset=utf-8 104.8918ms
+2026-01-06 16:20:17.081 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5068/api/Product - null null
+2026-01-06 16:20:17.094 +05:30 [INF] Executing endpoint 'EPAM.Assignment.InventoryManagement.API.Controllers.ProductController.GetAll (EPAM.Assignment.InventoryManagement.API)'
+2026-01-06 16:20:17.100 +05:30 [INF] Route matched with {action = "GetAll", controller = "Product"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.IEnumerable`1[EPAM.Assignment.InventoryManagement.Application.DTO.ProductDto]]] GetAll() on controller EPAM.Assignment.InventoryManagement.API.Controllers.ProductController (EPAM.Assignment.InventoryManagement.API).
+2026-01-06 16:20:17.109 +05:30 [INF] Fetching all products.
+2026-01-06 16:20:17.123 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.Linq.Enumerable+ListSelectIterator`2[[EPAM.Assignment.InventoryManagement.Domain.Entity.Product, EPAM.Assignment.InventoryManagement.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[EPAM.Assignment.InventoryManagement.Application.DTO.ProductDto, EPAM.Assignment.InventoryManagement.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-01-06 16:20:17.130 +05:30 [INF] Executed action EPAM.Assignment.InventoryManagement.API.Controllers.ProductController.GetAll (EPAM.Assignment.InventoryManagement.API) in 21.2629ms
+2026-01-06 16:20:17.136 +05:30 [INF] Executed endpoint 'EPAM.Assignment.InventoryManagement.API.Controllers.ProductController.GetAll (EPAM.Assignment.InventoryManagement.API)'
+2026-01-06 16:20:17.141 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5068/api/Product - 200 null application/json; charset=utf-8 59.4564ms
+2026-01-06 16:21:27.003 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5068/api/Product - null null
+2026-01-06 16:21:27.016 +05:30 [INF] Executing endpoint 'EPAM.Assignment.InventoryManagement.API.Controllers.ProductController.GetAll (EPAM.Assignment.InventoryManagement.API)'
+2026-01-06 16:21:27.025 +05:30 [INF] Route matched with {action = "GetAll", controller = "Product"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.IEnumerable`1[EPAM.Assignment.InventoryManagement.Application.DTO.ProductDto]]] GetAll() on controller EPAM.Assignment.InventoryManagement.API.Controllers.ProductController (EPAM.Assignment.InventoryManagement.API).
+2026-01-06 16:21:27.050 +05:30 [INF] Fetching all products.
+2026-01-06 16:21:27.063 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.Linq.Enumerable+ListSelectIterator`2[[EPAM.Assignment.InventoryManagement.Domain.Entity.Product, EPAM.Assignment.InventoryManagement.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[EPAM.Assignment.InventoryManagement.Application.DTO.ProductDto, EPAM.Assignment.InventoryManagement.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-01-06 16:21:27.073 +05:30 [INF] Executed action EPAM.Assignment.InventoryManagement.API.Controllers.ProductController.GetAll (EPAM.Assignment.InventoryManagement.API) in 23.1311ms
+2026-01-06 16:21:27.090 +05:30 [INF] Executed endpoint 'EPAM.Assignment.InventoryManagement.API.Controllers.ProductController.GetAll (EPAM.Assignment.InventoryManagement.API)'
+2026-01-06 16:21:27.099 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5068/api/Product - 200 null application/json; charset=utf-8 96.4084ms
+2026-01-06 16:21:42.501 +05:30 [INF] Request starting HTTP/1.1 POST http://localhost:5068/api/Product - application/json; charset=utf-8 null
+2026-01-06 16:21:42.511 +05:30 [INF] Executing endpoint 'EPAM.Assignment.InventoryManagement.API.Controllers.ProductController.Add (EPAM.Assignment.InventoryManagement.API)'
+2026-01-06 16:21:42.552 +05:30 [INF] Route matched with {action = "Add", controller = "Product"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult] Add(EPAM.Assignment.InventoryManagement.Application.DTO.ProductDto) on controller EPAM.Assignment.InventoryManagement.API.Controllers.ProductController (EPAM.Assignment.InventoryManagement.API).
+2026-01-06 16:21:42.642 +05:30 [INF] Adding a new product.
+2026-01-06 16:21:42.763 +05:30 [INF] Executing CreatedAtActionResult, writing value of type 'EPAM.Assignment.InventoryManagement.Application.DTO.ProductDto'.
+2026-01-06 16:21:42.812 +05:30 [INF] Executed action EPAM.Assignment.InventoryManagement.API.Controllers.ProductController.Add (EPAM.Assignment.InventoryManagement.API) in 253.8869ms
+2026-01-06 16:21:42.818 +05:30 [INF] Executed endpoint 'EPAM.Assignment.InventoryManagement.API.Controllers.ProductController.Add (EPAM.Assignment.InventoryManagement.API)'
+2026-01-06 16:21:42.824 +05:30 [INF] Request finished HTTP/1.1 POST http://localhost:5068/api/Product - 201 null application/json; charset=utf-8 322.8301ms
+2026-01-06 16:21:49.872 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5068/api/Product - null null
+2026-01-06 16:21:49.882 +05:30 [INF] Executing endpoint 'EPAM.Assignment.InventoryManagement.API.Controllers.ProductController.GetAll (EPAM.Assignment.InventoryManagement.API)'
+2026-01-06 16:21:49.886 +05:30 [INF] Route matched with {action = "GetAll", controller = "Product"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.IEnumerable`1[EPAM.Assignment.InventoryManagement.Application.DTO.ProductDto]]] GetAll() on controller EPAM.Assignment.InventoryManagement.API.Controllers.ProductController (EPAM.Assignment.InventoryManagement.API).
+2026-01-06 16:21:49.896 +05:30 [INF] Fetching all products.
+2026-01-06 16:21:49.902 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.Linq.Enumerable+ListSelectIterator`2[[EPAM.Assignment.InventoryManagement.Domain.Entity.Product, EPAM.Assignment.InventoryManagement.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[EPAM.Assignment.InventoryManagement.Application.DTO.ProductDto, EPAM.Assignment.InventoryManagement.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-01-06 16:21:49.910 +05:30 [INF] Executed action EPAM.Assignment.InventoryManagement.API.Controllers.ProductController.GetAll (EPAM.Assignment.InventoryManagement.API) in 13.3862ms
+2026-01-06 16:21:49.915 +05:30 [INF] Executed endpoint 'EPAM.Assignment.InventoryManagement.API.Controllers.ProductController.GetAll (EPAM.Assignment.InventoryManagement.API)'
+2026-01-06 16:21:49.919 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5068/api/Product - 200 null application/json; charset=utf-8 46.4992ms
+2026-01-06 16:21:58.855 +05:30 [INF] Request starting HTTP/1.1 DELETE http://localhost:5068/api/Product/11 - null null
+2026-01-06 16:21:58.870 +05:30 [INF] Executing endpoint 'EPAM.Assignment.InventoryManagement.API.Controllers.ProductController.Delete (EPAM.Assignment.InventoryManagement.API)'
+2026-01-06 16:21:58.897 +05:30 [INF] Route matched with {action = "Delete", controller = "Product"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult] Delete(Int32) on controller EPAM.Assignment.InventoryManagement.API.Controllers.ProductController (EPAM.Assignment.InventoryManagement.API).
+2026-01-06 16:21:58.913 +05:30 [INF] Deleting product with ID 11.
+2026-01-06 16:21:58.983 +05:30 [INF] Executing StatusCodeResult, setting HTTP status code 204
+2026-01-06 16:21:58.988 +05:30 [INF] Executed action EPAM.Assignment.InventoryManagement.API.Controllers.ProductController.Delete (EPAM.Assignment.InventoryManagement.API) in 79.5008ms
+2026-01-06 16:21:58.999 +05:30 [INF] Executed endpoint 'EPAM.Assignment.InventoryManagement.API.Controllers.ProductController.Delete (EPAM.Assignment.InventoryManagement.API)'
+2026-01-06 16:21:59.005 +05:30 [INF] Request finished HTTP/1.1 DELETE http://localhost:5068/api/Product/11 - 204 null null 150.1548ms
+2026-01-06 16:22:05.523 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5068/api/Product/search?term=pack - null null
+2026-01-06 16:22:05.542 +05:30 [INF] Executing endpoint 'EPAM.Assignment.InventoryManagement.API.Controllers.ProductController.Search (EPAM.Assignment.InventoryManagement.API)'
+2026-01-06 16:22:05.561 +05:30 [INF] Route matched with {action = "Search", controller = "Product"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.IEnumerable`1[EPAM.Assignment.InventoryManagement.Application.DTO.ProductDto]]] Search(System.String) on controller EPAM.Assignment.InventoryManagement.API.Controllers.ProductController (EPAM.Assignment.InventoryManagement.API).
+2026-01-06 16:22:05.582 +05:30 [INF] Searching products with term 'pack'.
+2026-01-06 16:22:05.599 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.Linq.Enumerable+ListSelectIterator`2[[EPAM.Assignment.InventoryManagement.Domain.Entity.Product, EPAM.Assignment.InventoryManagement.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[EPAM.Assignment.InventoryManagement.Application.DTO.ProductDto, EPAM.Assignment.InventoryManagement.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-01-06 16:22:05.604 +05:30 [INF] Executed action EPAM.Assignment.InventoryManagement.API.Controllers.ProductController.Search (EPAM.Assignment.InventoryManagement.API) in 33.2313ms
+2026-01-06 16:22:05.609 +05:30 [INF] Executed endpoint 'EPAM.Assignment.InventoryManagement.API.Controllers.ProductController.Search (EPAM.Assignment.InventoryManagement.API)'
+2026-01-06 16:22:05.613 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5068/api/Product/search?term=pack - 200 null application/json; charset=utf-8 90.4735ms
+2026-01-06 16:22:17.866 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5068/api/Product/4 - null null
+2026-01-06 16:22:17.875 +05:30 [INF] Executing endpoint 'EPAM.Assignment.InventoryManagement.API.Controllers.ProductController.GetById (EPAM.Assignment.InventoryManagement.API)'
+2026-01-06 16:22:17.900 +05:30 [INF] Route matched with {action = "GetById", controller = "Product"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[EPAM.Assignment.InventoryManagement.Application.DTO.ProductDto]] GetById(Int32) on controller EPAM.Assignment.InventoryManagement.API.Controllers.ProductController (EPAM.Assignment.InventoryManagement.API).
+2026-01-06 16:22:17.910 +05:30 [INF] Fetching product with ID 4.
+2026-01-06 16:22:17.925 +05:30 [INF] Executing OkObjectResult, writing value of type 'EPAM.Assignment.InventoryManagement.Application.DTO.ProductDto'.
+2026-01-06 16:22:17.933 +05:30 [INF] Executed action EPAM.Assignment.InventoryManagement.API.Controllers.ProductController.GetById (EPAM.Assignment.InventoryManagement.API) in 26.5506ms
+2026-01-06 16:22:17.940 +05:30 [INF] Executed endpoint 'EPAM.Assignment.InventoryManagement.API.Controllers.ProductController.GetById (EPAM.Assignment.InventoryManagement.API)'
+2026-01-06 16:22:17.949 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5068/api/Product/4 - 200 null application/json; charset=utf-8 82.6497ms
+2026-01-06 16:22:42.206 +05:30 [INF] Request starting HTTP/1.1 PUT http://localhost:5068/api/Product/4 - application/json; charset=utf-8 null
+2026-01-06 16:22:42.218 +05:30 [INF] Executing endpoint 'EPAM.Assignment.InventoryManagement.API.Controllers.ProductController.Update (EPAM.Assignment.InventoryManagement.API)'
+2026-01-06 16:22:42.243 +05:30 [INF] Route matched with {action = "Update", controller = "Product"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult] Update(Int32, EPAM.Assignment.InventoryManagement.Application.DTO.ProductDto) on controller EPAM.Assignment.InventoryManagement.API.Controllers.ProductController (EPAM.Assignment.InventoryManagement.API).
+2026-01-06 16:22:42.256 +05:30 [INF] Updating product with ID 4.
+2026-01-06 16:22:42.314 +05:30 [INF] Executing StatusCodeResult, setting HTTP status code 204
+2026-01-06 16:22:42.319 +05:30 [INF] Executed action EPAM.Assignment.InventoryManagement.API.Controllers.ProductController.Update (EPAM.Assignment.InventoryManagement.API) in 66.1904ms
+2026-01-06 16:22:42.325 +05:30 [INF] Executed endpoint 'EPAM.Assignment.InventoryManagement.API.Controllers.ProductController.Update (EPAM.Assignment.InventoryManagement.API)'
+2026-01-06 16:22:42.331 +05:30 [INF] Request finished HTTP/1.1 PUT http://localhost:5068/api/Product/4 - 204 null null 124.047ms
+2026-01-06 16:22:45.074 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5068/api/Product - null null
+2026-01-06 16:22:45.085 +05:30 [INF] Executing endpoint 'EPAM.Assignment.InventoryManagement.API.Controllers.ProductController.GetAll (EPAM.Assignment.InventoryManagement.API)'
+2026-01-06 16:22:45.090 +05:30 [INF] Route matched with {action = "GetAll", controller = "Product"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.IEnumerable`1[EPAM.Assignment.InventoryManagement.Application.DTO.ProductDto]]] GetAll() on controller EPAM.Assignment.InventoryManagement.API.Controllers.ProductController (EPAM.Assignment.InventoryManagement.API).
+2026-01-06 16:22:45.103 +05:30 [INF] Fetching all products.
+2026-01-06 16:22:45.112 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.Linq.Enumerable+ListSelectIterator`2[[EPAM.Assignment.InventoryManagement.Domain.Entity.Product, EPAM.Assignment.InventoryManagement.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[EPAM.Assignment.InventoryManagement.Application.DTO.ProductDto, EPAM.Assignment.InventoryManagement.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-01-06 16:22:45.121 +05:30 [INF] Executed action EPAM.Assignment.InventoryManagement.API.Controllers.ProductController.GetAll (EPAM.Assignment.InventoryManagement.API) in 17.9682ms
+2026-01-06 16:22:45.129 +05:30 [INF] Executed endpoint 'EPAM.Assignment.InventoryManagement.API.Controllers.ProductController.GetAll (EPAM.Assignment.InventoryManagement.API)'
+2026-01-06 16:22:45.134 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5068/api/Product - 200 null application/json; charset=utf-8 60.1009ms

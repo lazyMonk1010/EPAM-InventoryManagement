@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="EPAM.Assignment.InventoryManagement.API/EPAM.Assignment.InventoryManagement.API.csproj" />
+  <Project Path="EPAM.Assignment.InventoryManagement.Application/EPAM.Assignment.InventoryManagement.Application.csproj" />
+  <Project Path="EPAM.Assignment.InventoryManagement.ConsoleUI/EPAM.Assignment.InventoryManagement.ConsoleUI.csproj" Id="84a70105-d706-4015-b4fd-22e0cbd29809" />
+  <Project Path="EPAM.Assignment.InventoryManagement.Domain/EPAM.Assignment.InventoryManagement.Domain.csproj" />
+  <Project Path="EPAM.Assignment.InventoryManagement.Infrastructure/EPAM.Assignment.InventoryManagement.Infrastructure.csproj" />
+</Solution>
